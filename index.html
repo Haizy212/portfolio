@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdus Salaam Muhammad — Sysadmin & Web Developer</title>
+<meta name="description" content="Abdus Salaam Muhammad — Linux sysadmin, web developer, and open source contributor. WordPress, PHP, MySQL, Nginx, FreeBSD.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: { extend: { fontFamily: { sans: ['Inter','sans-serif'], mono: ['JetBrains Mono','monospace'] } } }
+}
+</script>
+<style>
+  html { scroll-behavior: smooth; }
+  body { background: #0a0a0f; }
+  .glow { background: radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99,102,241,.25), transparent); }
+  .card { background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.08); backdrop-filter: blur(8px); }
+  .card:hover { border-color: rgba(129,140,248,.4); transform: translateY(-2px); }
+  .card { transition: all .25s ease; }
+  .skill-tag { background: rgba(99,102,241,.12); border: 1px solid rgba(99,102,241,.25); }
+  .fade-in { opacity: 0; transform: translateY(20px); animation: fadeUp .7s ease forwards; }
+  @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
+  .grid-bg { background-image: linear-gradient(rgba(255,255,255,.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.03) 1px, transparent 1px); background-size: 48px 48px; }
+</style>
+</head>
+<body class="text-gray-200 font-sans antialiased">
+
+<!-- NAV -->
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-[#0a0a0f]/80 border-b border-white/5">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#top" class="font-mono text-sm text-indigo-400">abdus.dev</a>
+    <div class="hidden md:flex gap-8 text-sm text-gray-400">
+      <a href="#about" class="hover:text-white transition">About</a>
+      <a href="#skills" class="hover:text-white transition">Skills</a>
+      <a href="#projects" class="hover:text-white transition">Projects</a>
+      <a href="#opensource" class="hover:text-white transition">Open Source</a>
+      <a href="#experience" class="hover:text-white transition">Experience</a>
+      <a href="#contact" class="hover:text-white transition">Contact</a>
+    </div>
+    <a href="https://github.com/Haizy212" target="_blank" class="text-sm px-4 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 transition text-white font-medium">GitHub</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="top" class="relative min-h-screen flex items-center grid-bg">
+  <div class="absolute inset-0 glow"></div>
+  <div class="relative max-w-6xl mx-auto px-6 py-32 w-full">
+    <p class="fade-in font-mono text-indigo-400 text-sm mb-4" style="animation-delay:.1s">// hello world</p>
+    <h1 class="fade-in text-5xl md:text-7xl font-extrabold text-white leading-tight" style="animation-delay:.2s">
+      Abdus Salaam<br><span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-400 to-cyan-400">Muhammad</span>
+    </h1>
+    <p class="fade-in mt-6 text-xl text-gray-400 max-w-2xl" style="animation-delay:.3s">
+      Sysadmin & Web Developer — 7 years teaching English, 6 years running servers. I build and maintain the infrastructure behind websites: Linux, FreeBSD, Nginx, WordPress, MySQL.
+    </p>
+    <div class="fade-in mt-10 flex flex-wrap gap-4" style="animation-delay:.4s">
+      <a href="#projects" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 transition text-white font-semibold">View Projects</a>
+      <a href="#contact" class="px-6 py-3 rounded-lg border border-white/15 hover:border-indigo-400 hover:text-indigo-300 transition">Get in Touch</a>
+    </div>
+    <div class="fade-in mt-16 flex gap-8 text-sm text-gray-500" style="animation-delay:.5s">
+      <span>📍 Jakarta, Indonesia</span>
+      <span>🌐 Remote worldwide</span>
+      <span>💼 Open to work</span>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-white mb-8">About</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="card rounded-2xl p-8">
+        <h3 class="text-lg font-semibold text-white mb-3">Who I am</h3>
+        <p class="text-gray-400 leading-relaxed">
+          I'm a self-taught systems engineer and web developer from Indonesia. I've spent 6+ years keeping servers alive — from datacenter fleets in New Jersey to embedded computer vision on drones — and 7 years teaching English, which taught me how to explain complex things simply.
+        </p>
+        <p class="text-gray-400 leading-relaxed mt-4">
+          I care about things that actually work: fast websites, reliable servers, and code people can read. Currently focused on remote USD-paying work and building in public on GitHub.
+        </p>
+      </div>
+      <div class="card rounded-2xl p-8">
+        <h3 class="text-lg font-semibold text-white mb-3">What I do best</h3>
+        <ul class="space-y-3 text-gray-400">
+          <li class="flex gap-3"><span class="text-indigo-400">▸</span> WordPress & PHP site builds, maintenance, and performance</li>
+          <li class="flex gap-3"><span class="text-indigo-400">▸</span> Linux/FreeBSD server administration, Nginx, MySQL</li>
+          <li class="flex gap-3"><span class="text-indigo-400">▸</span> Automation with Bash, Python, Puppeteer</li>
+          <li class="flex gap-3"><span class="text-indigo-400">▸</span> Open source contributions to FreeBSD ports and upstream projects</li>
+          <li class="flex gap-3"><span class="text-indigo-400">▸</span> Technical writing and documentation</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-24 bg-white/[0.02]">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-white mb-8">Skills</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card rounded-2xl p-6">
+        <h3 class="font-semibold text-white mb-4">Systems & Servers</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Linux</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">FreeBSD</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Nginx</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Apache</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Docker</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">KVM</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">OCI</span>
+        </div>
+      </div>
+      <div class="card rounded-2xl p-6">
+        <h3 class="font-semibold text-white mb-4">Web & Data</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">WordPress</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">PHP</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">MySQL</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">PostgreSQL</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">MongoDB</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">JavaScript</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Python</span>
+        </div>
+      </div>
+      <div class="card rounded-2xl p-6">
+        <h3 class="font-semibold text-white mb-4">Tools & Practices</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Git</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Bash</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">Puppeteer</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">SSL/TLS</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">DNS</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">LDAP/AD</span>
+          <span class="skill-tag text-xs px-3 py-1 rounded-full text-indigo-300">NetFlow</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-white mb-8">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="card rounded-2xl p-8">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-xl font-semibold text-white">Vithaya</h3>
+          <span class="text-xs font-mono text-indigo-400">Node.js</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Self-bootstrapping Linux launcher for Open-LLM-VTuber web mode. Shell automation that gets a local LLM voice assistant running with one command.</p>
+        <a href="https://github.com/Haizy212" target="_blank" class="inline-block mt-4 text-sm text-indigo-400 hover:text-indigo-300">View on GitHub →</a>
+      </div>
+      <div class="card rounded-2xl p-8">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-xl font-semibold text-white">c-BSD</h3>
+          <span class="text-xs font-mono text-indigo-400">FreeBSD</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Personal BSD-based project exploring FreeBSD customization, ports, and desktop workflows. Includes guides for running Zed editor on FreeBSD 15.1.</p>
+        <a href="https://github.com/Haizy212" target="_blank" class="inline-block mt-4 text-sm text-indigo-400 hover:text-indigo-300">View on GitHub →</a>
+      </div>
+      <div class="card rounded-2xl p-8">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-xl font-semibold text-white">Face Recognition for Drone Fleet</h3>
+          <span class="text-xs font-mono text-indigo-400">Embedded CV</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Sole engineer adding facial recognition to shipped drone hardware under a compressed timeline. Custom face-matching from scratch: per-pixel capture, MySQL profile storage, ~95% accuracy in live testing.</p>
+      </div>
+      <div class="card rounded-2xl p-8">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-xl font-semibold text-white">Ad-Serving Platform</h3>
+          <span class="text-xs font-mono text-indigo-400">Full Stack</span>
+        </div>
+        <p class="text-gray-400 text-sm leading-relaxed">Designed and built a custom ad-serving platform from the ground up for a law/IP firm, with automated audience targeting by geography and behavior across web, social, and YouTube.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OPEN SOURCE -->
+<section id="opensource" class="py-24 bg-white/[0.02]">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-white mb-4">Open Source Contributions</h2>
+    <p class="text-gray-400 mb-8">Pull requests across FreeBSD ports and upstream projects.</p>
+    <div class="grid md:grid-cols-2 gap-4">
+      <a href="https://github.com/freebsd/freebsd-ports/pull/713" target="_blank" class="card rounded-xl p-5 block hover:border-indigo-400">
+        <div class="flex justify-between items-start">
+          <div>
+            <p class="font-semibold text-white text-sm">www/chawan: update 0.5.4 → 0.5.5</p>
+            <p class="text-gray-500 text-xs mt-1">freebsd/freebsd-ports</p>
+          </div>
+          <span class="text-xs text-indigo-400 font-mono">PR #713</span>
+        </div>
+      </a>
+      <a href="https://github.com/monitoring-plugins/monitoring-plugins/pull/2419" target="_blank" class="card rounded-xl p-5 block hover:border-indigo-400">
+        <div class="flex justify-between items-start">
+          <div>
+            <p class="font-semibold text-white text-sm">check_swap: use total_swap_mb for total metric</p>
+            <p class="text-gray-500 text-xs mt-1">monitoring-plugins/monitoring-plugins</p>
+          </div>
+          <span class="text-xs text-indigo-400 font-mono">PR #2419</span>
+        </div>
+      </a>
+      <a href="https://github.com/getmail6/getmail6/pull/321" target="_blank" class="card rounded-xl p-5 block hover:border-indigo-400">
+        <div class="flex justify-between items-start">
+          <div>
+            <p class="font-semibold text-white text-sm">message: disable header folding when serializing</p>
+            <p class="text-gray-500 text-xs mt-1">getmail6/getmail6</p>
+          </div>
+          <span class="text-xs text-indigo-400 font-mono">PR #321</span>
+        </div>
+      </a>
+      <a href="https://github.com/freebsd/freebsd-ports/pull/714" target="_blank" class="card rounded-xl p-5 block hover:border-indigo-400">
+        <div class="flex justify-between items-start">
+          <div>
+            <p class="font-semibold text-white text-sm">misc/py-transformers: mark BROKEN with tokenizers≥1.0</p>
+            <p class="text-gray-500 text-xs mt-1">freebsd/freebsd-ports</p>
+          </div>
+          <span class="text-xs text-indigo-400 font-mono">PR #714</span>
+        </div>
+      </a>
+      <a href="https://github.com/freebsd/freebsd-ports/pull/715" target="_blank" class="card rounded-xl p-5 block hover:border-indigo-400">
+        <div class="flex justify-between items-start">
+          <div>
+            <p class="font-semibold text-white text-sm">textproc/quarto: use textproc/dart-sass</p>
+            <p class="text-gray-500 text-xs mt-1">freebsd/freebsd-ports</p>
+          </div>
+          <span class="text-xs text-indigo-400 font-mono">PR #715</span>
+        </div>
+      </a>
+      <a href="https://github.com/karma-neo/karma/pull/25" target="_blank" class="card rounded-xl p-5 block hover:border-indigo-400">
+        <div class="flex justify-between items-start">
+          <div>
+            <p class="font-semibold text-white text-sm">cli: add show-report command</p>
+            <p class="text-gray-500 text-xs mt-1">karma-neo/karma</p>
+          </div>
+          <span class="text-xs text-indigo-400 font-mono">PR #25</span>
+        </div>
+      </a>
+    </div>
+    <a href="https://github.com/Haizy212" target="_blank" class="inline-block mt-8 text-indigo-400 hover:text-indigo-300 text-sm">See all on GitHub →</a>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="py-24">
+  <div class="max-w-6xl mx-auto px-6">
+    <h2 class="text-3xl font-bold text-white mb-8">Experience</h2>
+    <div class="space-y-6">
+      <div class="card rounded-2xl p-6">
+        <div class="flex flex-wrap justify-between gap-2 mb-2">
+          <h3 class="text-lg font-semibold text-white">IT Engineer — Web Infrastructure & Ad Platform Systems</h3>
+          <span class="text-sm text-gray-500">Feb 2026 – May 2026 · Aamhas Inc. · Remote</span>
+        </div>
+        <p class="text-gray-400 text-sm">Built a custom ad-serving platform and automated audience targeting engine. Managed full web hosting stacks (email, DNS, HTTP/FTP, Tomcat, PHP, MySQL) across RHEL, CentOS, Debian, FreeBSD.</p>
+      </div>
+      <div class="card rounded-2xl p-6">
+        <div class="flex flex-wrap justify-between gap-2 mb-2">
+          <h3 class="text-lg font-semibold text-white">Software Engineer — Embedded Computer Vision</h3>
+          <span class="text-sm text-gray-500">Dec 2025 – Feb 2026 · Lamandau LLC · Jakarta</span>
+        </div>
+        <p class="text-gray-400 text-sm">Sole engineer adding facial recognition to a drone fleet. Custom face-matching system from scratch, ~95% accuracy in live testing.</p>
+      </div>
+      <div class="card rounded-2xl p-6">
+        <div class="flex flex-wrap justify-between gap-2 mb-2">
+          <h3 class="text-lg font-semibold text-white">Linux Systems Engineer</h3>
+          <span class="text-sm text-gray-500">Dec 2024 – Dec 2025 · ID Government · Jakarta</span>
+        </div>
+        <p class="text-gray-400 text-sm">Active Directory, Group Policy, Windows Server services, SQL Server backups, security audits, automation scripting.</p>
+      </div>
+      <div class="card rounded-2xl p-6">
+        <div class="flex flex-wrap justify-between gap-2 mb-2">
+          <h3 class="text-lg font-semibold text-white">Systems Administrator</h3>
+          <span class="text-sm text-gray-500">Dec 2019 – Dec 2023 · ServerHub Holdings LLC · Remote (New Jersey)</span>
+        </div>
+        <p class="text-gray-400 text-sm">Automated OS provisioning, Puppet config management, Icinga/Nagios monitoring across a legacy webserver fleet. IPv6 deployment, redundant load balancer, S3 integration, NetFlow analysis. L1–L3 support across 16 datacenters.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 bg-white/[0.02]">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <h2 class="text-3xl font-bold text-white mb-4">Let's work together</h2>
+    <p class="text-gray-400 mb-10">Need a website built, maintained, or a server wrangled? I'm available for remote work.</p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="mailto:abdussmujahid@gmail.com" class="px-6 py-3 rounded-lg bg-indigo-600 hover:bg-indigo-500 transition text-white font-semibold">Email Me</a>
+      <a href="https://github.com/Haizy212" target="_blank" class="px-6 py-3 rounded-lg border border-white/15 hover:border-indigo-400 transition">GitHub</a>
+      <a href="https://www.linkedin.com" target="_blank" class="px-6 py-3 rounded-lg border border-white/15 hover:border-indigo-400 transition">LinkedIn</a>
+    </div>
+    <p class="mt-10 text-sm text-gray-600 font-mono">abdussmujahid@gmail.com · +62 851-2334-0471</p>
+  </div>
+</section>
+
+<footer class="py-8 border-t border-white/5 text-center text-sm text-gray-600">
+  <p>© 2026 Abdus Salaam Muhammad · Built with HTML, Tailwind & too much coffee</p>
+</footer>
+
+</body>
+</html>
